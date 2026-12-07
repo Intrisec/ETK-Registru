@@ -6437,6 +6437,31 @@ ARTEFACTE: F-VAL-NARC-001 v1 (.md Path A + .docx OOXML) = propunere, NU inserți
 
 STATUT: sinteză + verificare; nimic aterizat în fișiere canonice. Rafinare onestă: Tip1 ≠ narcisism vulnerabil (Pincus/Miller) — e deficit/depresie goală.
 
+# APPEND — v3.145 (2026-12-07) · Partea CXLIX
+
+## CXLIX.1 FINISARE ACPS v14.0-5 — mărginire + coerență Anexa A + re-validare + simplificare
+
+**Scop:** finisare/corectare ACPS (NU dezvoltare). Lucrat pe copie → `ACPS_v14_0-5_CANONIC_EN_FINAL_2026-12-07.docx` (XML-safe, validator PASS). Bază: `..._corectat_2026-11-26.docx`. Narativ complet = SCRISOARE_CATRE_INSTANTA_URMATOARE_2026-12-07 (Project).
+
+**Corecție canonică nouă (1):** M9 v14 — Eq.51 (A_Q) primește leak `−τ_leak_AQ·A_Q`, τ_leak_AQ=5·10⁻⁴ (Cat. B, well-posedness, analog M8). Motiv: `A_Q* = α_AQ·Q·Γ/[δ_AQ·(1−Q)] → ∞` la Q→1; cu leak → A_Q*≈20 finit.
+
+**Coerență (fără schimbare de valori):**
+- Anexa A sincronizată cu corpul: Eq.46 `(1−U)` [M6], Eq.45 `(1−F/F_max)` [M7], Eq.13 `−τ_leak·t_KR` [M8].
+- Simplificare (adnotare Anexa B, Sobol §9G.1 + Anexa M.3): 5 esențiali (ε, A_eps, α_D, γ_I, γ_KVS), 15 fixabili la nominal, 3 seturi (60/35/5).
+- θ_NP (Eq.24): variabilă terminală izolată (0 utilizări) → clamp readout θ_NP≤θ_NP_max [S]; fără saturare M.
+- Normalizare Th_val (derivată min–max): adult/HEP 0.50, perinatal/Ca²⁺ 0.33 → reconciliază splitul 0.35/0.50.
+
+**Re-validare 7D + 500 MC (RK45, 510 rulări/config, zero NaN/Inf):** worst-case OFF→ON — U 10.1→1.00; F 103→4.95; t_KR→finit (~2600); A_Q 65→19.6. M6/M7/M8/M9 = re-validate (mărginire).
+
+**R-43 (Cochran/TET2):** corp deja corect (106(5):632–645, PMID 32330418, OR 2.3 = ledger). Flag skill = fals pozitiv; tabel corector (584–596/OR=2.2) stale → NU s-a aplicat.
+
+**ÎNCHISE:** L31 (M6) · L32 (M7) · L_new-4 (Th_val≡θ_c) · L22 (Pc dual) · L_new-5 (CPP vs ε) · Eq.50-orfană (fals pozitiv).
+
+**PENDING:** L24 (numerotare satelit) · eticheta canonic → ACPS_v14_0-5_FINAL_2026-12-07 · RK4/DOP853 (paritate L26, opțional) · P2 blocate pe date (Th_val EOS, κ_ε, β_θ, γ_I, α_cross/α_int, I_basal, τ_ratio, α_AQ/δ_AQ, β_C) · dezvoltare parcată (Σ₉ Syt4/C_R, Ruta B, P42–44, L33, L34, Nun Study).
+
+
+
+
 
 
 
