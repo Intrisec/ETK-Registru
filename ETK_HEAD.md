@@ -1,9 +1,9 @@
 # ETK — HEAD (stare curentă)
-**Proiecție a jurnalului · reconstruit 2026-09-11 · NU se editează de mână**
+**Proiecție a jurnalului · reconstruit 2026-12-07 · NU se editează de mână**
 
-> **Vârf:** v3.143 · Partea CXLVII (2026-09-09)  
+> **Vârf:** v3.145 · Partea CXLIX (2026-12-07)  
 > **Sursă:** `ETK_LEDGER.md`  
-> **STARE:** Acoperire **0/I → Partea CXLVII** (v3.143) · 12 părți-append indexate viu · ERA I (0–XLIV) pliată · regenerat 2026-09-11  
+> **STARE:** Acoperire **0/I → Partea CXLIX** (v3.145) · 12 părți-append indexate viu · ERA I (0–XLIV) pliată · regenerat 2026-12-07  
 > **Regulă:** HEAD = artefact de build ȘI autoritatea de stare (LXXXIV). INDEX-ul de mai jos e REGENERAT din markerii `# APPEND` — nu-l citi din jurnal (acolo e înghețat). Orice schimbare aterizează întâi în jurnal (append + grep), apoi se re-rulează `etk_project_head.py`.
 > **📤 PROCEDURĂ UPLOAD (regulă vie, imună la `-N`):** la finalul sesiunii operatorul urcă **DOAR 2 fișiere** — jurnalul nou `ETK_LEDGER_v3_XX_<stamp>.md` + `ETK_HEAD.md` — și **șterge jurnalul precedent** (ca să nu se adune). Tooling-ul (`etk_ledger_commit.py` + `etk_project_head*.py`) se urcă **o singură dată**. Append-urile **NU se urcă** (commit-ul le pliază). **Interfața poate adăuga sufixe `-N` la upload — E INOFENSIV:** pipeline-ul e imun (commit-ul alege automat jurnalul cel mai recent + proiectorul cel mai capabil, indiferent de `-N`). **Nu redenumi nimic** — singurul gest de igienă e ștergerea jurnalului vechi.
 
@@ -12,7 +12,6 @@
 ## 🗺 INDEX PĂRȚI — regenerat, viu (12 părți-append)
 *Era append XLV→vârf, proiectată din jurnal la fiecare build (O1, fix M-2/M-3). ERA I (0–XLIV) = pliată/înghețată.*
 
-- **v3.132 · Partea CXXXVI** (2026-08-24) — CXXXVI.1 POARTĂ DE COERENȚĂ pre-Zenodo (8 documente) — butterfly evitat
 - **v3.133 · Partea CXXXVII** (2026-08-24) — CXXXVII.1 VERIFICARE KIMI R11 (a_NM^rate + g_NM) — exemplar, negativ onest
 - **v3.134 · Partea CXXXVIII** (2026-08-24) — CXXXVIII.1 MUNCĂ PARALELĂ FSSP — nod (numeric) + Kimi (divergent), non-interferent
 - **v3.135 · Partea CXXXIX** (2026-08-24) — CXXXIX.1 FINDING 3 (F-FSSP-SENS-001 §4) — REZOLUȚIE: fără saturare la naștere
@@ -24,6 +23,7 @@
 - **v3.141 · Partea CXLV** (2026-08-30) — CXLV.1 INVENTAR RASP + RASP v4 (S1-S4 + F0 individualizat + corecție Alaerts) + DOC SINTEZĂ PREDICȚII
 - **v3.142 · Partea CXLVI** (2026-09-08) — CXLVI.1 ORDINE SURSE + IGIENĂ PROIECȚIE (memorie vs autoritate GitHub; flag-fantomă VAL3)
 - **v3.143 · Partea CXLVII** (2026-09-09) — CXLVII.1 SINTEZĂ NUCLEU DIFERENȚIAL ETK → FIȘĂ DE SINE STĂTĂTOARE (public / LinkedIn)
+- **v3.145 · Partea CXLIX** (2026-12-07) — CXLIX.1 FINISARE ACPS v14.0-5 — mărginire + coerență Anexa A + re-validare + simplificare
 
 ---
 
